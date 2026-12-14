@@ -34,3 +34,7 @@ python -m streamlit run app.py
 OpenAI Codex generated the implementation, synthetic example, tests and documentation from a user-provided project brief and ran local tests. No production deployment or real customer results are claimed.
 
 [Interview practice in Hinglish](INTERVIEW.md)
+
+## Database verification
+
+GitHub Actions starts a disposable MySQL 8.4 service. After the unit tests, check_mysql.py seeds the database, verifies that a second import cannot overwrite the table, compares every paid order against the CSV and executes both analytics queries. Run this check only with a fresh demo database.

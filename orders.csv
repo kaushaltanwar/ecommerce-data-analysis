@@ -1,0 +1,13 @@
+order_id,ordered_on,customer,category,quantity,price_inr,status
+1,2026-01-02,A,Books,2,300,paid
+2,2026-01-10,B,Audio,1,1200,paid
+3,2026-01-17,C,Office,1,500,refunded
+4,2026-02-04,A,Office,2,500,paid
+5,2026-02-18,D,Audio,1,1200,paid
+6,2026-02-20,E,Books,1,300,paid
+7,2026-03-01,B,Books,3,300,paid
+8,2026-03-16,F,Office,1,500,cancelled
+9,2026-03-24,C,Office,1,500,paid
+10,2026-04-10,A,Audio,1,1200,paid
+11,2026-04-12,F,Office,2,500,paid
+12,2026-04-18,D,Books,2,300,paid
